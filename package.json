@@ -1,0 +1,55 @@
+{
+  "name": "dsh-form-pilot",
+  "version": "0.0.1",
+  "type": "module",
+  "description": "汐岸·录入：把数据识别并填进网页表单，支持连接用户自己的浏览器或专用浏览器两种模式，只填不提交。",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "compatibility": {
+      "dsh": ">=0.2.1-rc.2 <0.5.0",
+      "node": ">=20",
+      "profiles": [
+        "desktop",
+        "web"
+      ]
+    }
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "author": {
+    "name": "Lh1314-China",
+    "url": "https://github.com/Lh1314-China"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Lh1314-China/dsh-form-pilot.git"
+  },
+  "homepage": "https://github.com/Lh1314-China/dsh-form-pilot#readme",
+  "bugs": {
+    "url": "https://github.com/Lh1314-China/dsh-form-pilot/issues"
+  },
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness"
+  ],
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Form Pilot",
+    "description": "Recognize web forms and fill in data. Attach to your signed-in browser or let the plugin keep its own browser profile with sign-ins. Scan fields, match by label, preview with dry-run; never submits automatically.",
+    "detail": "docs/DETAIL.md"
+  }
+}
